@@ -1,7 +1,7 @@
 # Hi there, I'm Andhika 👋
 ## About me:
 - 🔭 I’m currently Jobseeker
-- 👨🏻‍💻 I'm like job as an administrator or programmer
+- 👨🏻‍💻 I like working as an administrator or programmer
 - 🤝🏻 I’m looking to collaborate as Website Developer and Mobile Developer
 - 💬 Ask me about anything
 - 📫 How to reach me: andhikaarfn@gmail.com
@@ -16,7 +16,7 @@
    - Created daily production and raw material mixing plans using SAP Bussiness One
    - Managed and processed Goods Receipt PO (GRPO) in SAP Bussiness One
    - Performed end-of-month stock reconciliation between physical counts and SAP system records
-   - Created an interactive digital dashboard for raw materials warehouse monitoring using Looker Studio and AppScript
+   - Created an interactive digital dashboard for raw materials warehouse monitoring using Looker Studio and Apps Script
 #### 2. [PT. Mada Wikri Tunggal | Plant 3](http://www.madawikri.co.id/) | Operator | Cikarang `Sep 2025 - Des 2025`
    - Managed inventory flows
    - Sorted production parts into the finished goods inventory
@@ -30,7 +30,7 @@
 
 [<img align="left" alt="PHP" width="50px" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/PHP-logo.svg/3840px-PHP-logo.svg.png?utm_source=id.wikipedia.org&utm_campaign=index&utm_content=thumbnail" style="padding-right:10px;" />][webdev]
 [<img align="left" alt="JavaScript" width="50px" src="https://logos-world.net/wp-content/uploads/2023/02/JavaScript-Symbol.png" style="padding-right:10px;" />][webdev]
-[<img align="left" alt="Python" width="50px" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Python_logo_and_wordmark.svg/3840px-Python_logo_and_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" style="padding-right:10px;" />][webdev]
+[<img align="left" alt="Python" width="75px" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Python_logo_and_wordmark.svg/3840px-Python_logo_and_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" style="padding-right:10px;" />][webdev]
 [<img align="left" alt="MySQL" width="50px" src="https://thumb.wikimedia.org/wikipedia/id/thumb/d/dd/MySQL_logo.svg/1280px-MySQL_logo.svg.png?utm_source=id.wikipedia.org&utm_campaign=index&utm_content=thumbnail" style="padding-right:10px;" />][webdev]
 [<img align="left" alt="Codeigniter" width="30px" src="https://cdn.freebiesupply.com/logos/large/2x/codeigniter-logo-png-transparent.png" style="padding-right:0px;" />][webdev]
 [<img align="left" alt="VSCode" width="30px" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/3840px-Visual_Studio_Code_1.35_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" style="padding-right:10px;" />][webdev]
