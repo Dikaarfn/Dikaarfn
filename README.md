@@ -26,6 +26,7 @@
 #### 4. [Hotel Royal Bogor](https://hotelroyalbogor.com/) | Student Intern | Bogor `Sep 2022 - Dec 2022`
    - Created Signboard using Photoshop for day-to-day routine
    - Monitored WiFi Networks using Ruijie Cloud
+   - Troubleshooted hardware and software issues
 ---
 
 ### Languages and Tools:
@@ -39,7 +40,7 @@
 [<img align="left" alt="SAP" width="50px" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/SAP_2011_logo.svg/500px-SAP_2011_logo.svg.png?utm_source=id.wikipedia.org&utm_campaign=index&utm_content=thumbnail" style="padding-right:10px;" />][webdev]
 [<img align="left" alt="Microsoft Office" width="50px" src="https://diengcyber.com/wp-content/uploads/2022/01/office.jpg" style="padding-right:10px;" />][webdev]
 [<img align="left" alt="Google Apps Script" width="50px" src="https://media.licdn.com/dms/image/v2/C4D12AQH9jttkuWGkXw/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1627301429603?e=2147483647&v=beta&t=0WXHnJ_9VI1rWCLpSfClPLgYFtxa3QT788AyNIom0SE" style="padding-right:10px;" />][webdev]
-[<img align="left" alt="Google Sheets" width="100px" src="https://static.cdnlogo.com/logos/g/92/google-sheets-full.svg" style="padding-right:10px;" />][webdev]
+[<img align="left" alt="Google Sheets" width="75px" src="https://static.cdnlogo.com/logos/g/92/google-sheets-full.svg" style="padding-right:10px;" />][webdev]
 
 <br />
 <br />
