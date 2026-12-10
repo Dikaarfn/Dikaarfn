@@ -28,14 +28,14 @@
 
 ### Languages and Tools:
 
-[<img align="left" alt="PHP" width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/PHP-logo.svg/1200px-PHP-logo.svg.png" style="padding-right:10px;" />][webdev]
-[<img align="left" alt="JavaScript" width="30px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/JavaScript-logo.png/800px-JavaScript-logo.png" style="padding-right:10px;" />][webdev]
-[<img align="left" alt="Python" width="30px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/1200px-Python-logo-notext.svg.png" style="padding-right:10px;" />][webdev]
-[<img align="left" alt="MySQL" width="50px" src="https://id.wikipedia.org/wiki/MySQL" style="padding-right:10px;" />][webdev]
+[<img align="left" alt="PHP" width="50px" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/PHP-logo.svg/3840px-PHP-logo.svg.png?utm_source=id.wikipedia.org&utm_campaign=index&utm_content=thumbnail" style="padding-right:10px;" />][webdev]
+[<img align="left" alt="JavaScript" width="30px" src="https://logos-world.net/wp-content/uploads/2023/02/JavaScript-Symbol.png" style="padding-right:10px;" />][webdev]
+[<img align="left" alt="Python" width="30px" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Python_logo_and_wordmark.svg/3840px-Python_logo_and_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" style="padding-right:10px;" />][webdev]
+[<img align="left" alt="MySQL" width="50px" src="https://thumb.wikimedia.org/wikipedia/id/thumb/d/dd/MySQL_logo.svg/1280px-MySQL_logo.svg.png?utm_source=id.wikipedia.org&utm_campaign=index&utm_content=thumbnail" style="padding-right:10px;" />][webdev]
 [<img align="left" alt="Codeigniter" width="30px" src="https://cdn.freebiesupply.com/logos/large/2x/codeigniter-logo-png-transparent.png" style="padding-right:0px;" />][webdev]
-[<img align="left" alt="VSCode" width="30px" src="https://commons.wikimedia.org/wiki/File:Visual_Studio_Code_1.35_icon.svg" style="padding-right:10px;" />][webdev]
-[<img align="left" alt="SAP" width="30px" src="https://id.wikipedia.org/wiki/Berkas:SAP_2011_logo.svg" style="padding-right:10px;" />][webdev]
-[<img align="left" alt="Microsoft Office" width="30px" src="https://www.figma.com/community/file/1349034226966422898/microsoft-logos" style="padding-right:10px;" />][webdev]
+[<img align="left" alt="VSCode" width="30px" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/3840px-Visual_Studio_Code_1.35_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" style="padding-right:10px;" />][webdev]
+[<img align="left" alt="SAP" width="30px" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/SAP_2011_logo.svg/500px-SAP_2011_logo.svg.png?utm_source=id.wikipedia.org&utm_campaign=index&utm_content=thumbnail" style="padding-right:10px;" />][webdev]
+[<img align="left" alt="Microsoft Office" width="30px" src="https://s3-alpha.figma.com/hub/file/5319549900/95d4ea6d-86cf-4a49-86d4-32e34cd424b7-cover.png" style="padding-right:10px;" />][webdev]
 [<img align="left" alt="Google AppScript" width="30px" src="https://media.licdn.com/dms/image/v2/C4D12AQH9jttkuWGkXw/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1627301429603?e=2147483647&v=beta&t=0WXHnJ_9VI1rWCLpSfClPLgYFtxa3QT788AyNIom0SE" style="padding-right:10px;" />][webdev]
 
 <br />
